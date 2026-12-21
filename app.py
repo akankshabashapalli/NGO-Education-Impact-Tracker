@@ -133,7 +133,7 @@ try:
 
         attendance_df = pd.read_csv("attendance.csv")
 
-        assessments_df = pd.read_csv("data/assessments.csv")
+        assessments_df = pd.read_csv("assessments.csv")
 
         attendance_df["date"] = pd.to_datetime(
             attendance_df["date"],
