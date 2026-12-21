@@ -131,7 +131,7 @@ try:
 
         students_df = pd.read_csv("students.csv")
 
-        attendance_df = pd.read_csv("data/attendance.csv")
+        attendance_df = pd.read_csv("attendance.csv")
 
         assessments_df = pd.read_csv("data/assessments.csv")
 
