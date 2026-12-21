@@ -426,7 +426,7 @@ if page == "Home":
 
     st.markdown("---")
 
-    image_path = Path("assets/children_reading.JPG")
+    image_path = Path("children_reading.JPG")
 
     if image_path.exists():
 
@@ -438,7 +438,7 @@ if page == "Home":
     else:
 
         st.warning(
-            "Image not found. Check assets/children_reading.JPG"
+            "Image not found. Check children_reading.JPG"
         )
 
     st.markdown("---")
