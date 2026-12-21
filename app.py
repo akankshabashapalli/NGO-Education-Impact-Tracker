@@ -129,7 +129,7 @@ try:
 
     with st.spinner("Loading programme data... Please wait."):
 
-        students_df = pd.read_csv("data/students.csv")
+        students_df = pd.read_csv("students.csv")
 
         attendance_df = pd.read_csv("data/attendance.csv")
 
